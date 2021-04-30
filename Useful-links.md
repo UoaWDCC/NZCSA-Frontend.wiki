@@ -4,11 +4,11 @@ The following are documentation you can refer to during the development of the N
 ## Install Material ui
 https://material-ui.com/getting-started/installation/
 
-## Material ui docs
-https://material-ui.com/components/grid/
+## Material ui documentation
+https://material-ui.com/
 
-## React docs
+## React documentation
 https://reactjs.org/docs/components-and-props.html
 
-## React Hooks docs
+## React Hooks documentation
 https://reactjs.org/docs/hooks-effect.html
